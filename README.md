@@ -1,4 +1,6 @@
-# Olá, eu sou o Davi 👋
+<p align="center">
+  <img src="assets/davi-banner.gif" alt="Olá, eu sou o Davi — Desenvolvedor Android, Linux e IA" width="100%" />
+</p>
 
 Sou desenvolvedor focado em **Android, Linux e inteligência artificial**. Gosto de construir experiências leves, rápidas e criativas — tecnologia que resolve sem pesar, com a liberdade do open source.
 
